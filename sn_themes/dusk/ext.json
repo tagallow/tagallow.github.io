@@ -1,0 +1,18 @@
+{
+  "identifier": "custom.theme.a4b75ad79d23b7c02fe4b146",
+  "name": "My theme",
+  "version": "1.0.0",
+  "description": "My theme theme for Standard Notes",
+  "content_type": "SN|Theme",
+  "area": "themes",
+  "main": "theme.css",
+  "dock_icon": {
+    "type": "circle",
+    "background_color": "#ffac95",
+    "foreground_color": "#000000",
+    "border_color": "#3e445c"
+  },
+  "url": "https://tagallow.com/sn_themes/dusk/theme.css",
+  "latest_url": "https://tagallow.com/sn_themes/dusk/ext.json",
+  "download_url": "https://tagallow.com/sn_themes/dusk/theme.zip"
+}
