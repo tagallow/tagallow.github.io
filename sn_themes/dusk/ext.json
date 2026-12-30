@@ -1,8 +1,8 @@
 {
   "identifier": "custom.theme.a4b75ad79d23b7c02fe4b146",
-  "name": "My theme",
+  "name": "dusk",
   "version": "1.0.0",
-  "description": "My theme theme for Standard Notes",
+  "description": "dusk theme for Standard Notes",
   "content_type": "SN|Theme",
   "area": "themes",
   "main": "theme.css",
